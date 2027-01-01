@@ -1,6 +1,6 @@
 # Contributing to BulkSeq Studio
 
-Documentation corrections, reproducible bug reports and focused code changes are welcome. Use [Discussions](https://github.com/tunabirgun/bulkseq-studio/discussions) for questions and early ideas; open an [issue](https://github.com/tunabirgun/bulkseq-studio/issues/new/choose) when there is a specific defect or proposed feature to track.
+Documentation corrections, reproducible bug reports and focused code changes are welcome. Use [Discussions](https://github.com/tunabirgun/BulkSeqStudio/discussions) for questions and early ideas; open an [issue](https://github.com/tunabirgun/BulkSeqStudio/issues/new/choose) when there is a specific defect or proposed feature to track.
 
 ## Report a problem
 
@@ -20,7 +20,7 @@ Use Python 3.12 for parity with CI. From the repository root, create a separate 
 
 Run the affected tests with `python -m pytest -q tests/<test_file>.py`, replacing the placeholder with the relevant file. Run the full suite with `python -m pytest -q` before proposing changes that cross modules. Tests that need an unavailable R or platform runtime may skip locally; report those skips. Hosted CI runs the platform matrix and mandatory R checks. Some tests and analysis checks require the configured Linux backend; installing the GUI's Python packages alone does not provide it.
 
-Windows analysis uses WSL2; native Linux is also supported. macOS tests cover the GUI/configuration layer, not a supported macOS analysis backend. See the [setup guide](https://tunabirgun.github.io/bulkseq-studio/guide.html) for backend requirements. Do not replace existing research environments to run tests.
+Windows analysis uses WSL2; native Linux is also supported. macOS tests cover the GUI/configuration layer, not a supported macOS analysis backend. See the [setup guide](https://tunabirgun.github.io/BulkSeqStudio/guide.html) for backend requirements. Do not replace existing research environments to run tests.
 
 ## Documentation and scientific outputs
 

@@ -29,10 +29,10 @@ from _enrichment_evidence import evidence_lines  # noqa: E402
 from _sample_labels import retained_sample_ids, sample_label_rows  # noqa: E402
 from _strandedness_text import realized_strandedness_text  # noqa: E402
 
-REPO_URL = "https://github.com/tunabirgun/bulkseq-studio"
-RELEASES_URL = "https://github.com/tunabirgun/bulkseq-studio/releases/latest"
+REPO_URL = "https://github.com/tunabirgun/BulkSeqStudio"
+RELEASES_URL = "https://github.com/tunabirgun/BulkSeqStudio/releases/latest"
 AUTHOR_URL = "https://github.com/tunabirgun"
-DOCS_URL = "https://tunabirgun.github.io/bulkseq-studio/"
+DOCS_URL = "https://tunabirgun.github.io/BulkSeqStudio/"
 
 # The name every DE engine writes for the interval-test companion column. It is the specification
 # of the results CSV, so it is stated here and pinned against the four engines by

@@ -53,4 +53,4 @@ From: debian:bookworm-slim
 
 %labels
     org.opencontainers.image.title BulkSeq Studio
-    org.opencontainers.image.source https://github.com/tunabirgun/bulkseq-studio
+    org.opencontainers.image.source https://github.com/tunabirgun/BulkSeqStudio

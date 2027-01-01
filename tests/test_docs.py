@@ -30,10 +30,10 @@ RELEASE_HEADING = re.search(r"^## (\d+\.\d+\.\d+) — \d{4}-\d{2}-\d{2}(?:\s|$)"
 assert RELEASE_HEADING, "CHANGELOG.md has no dated release section"
 # The dated release record is independent of application and site declarations.
 PUBLIC_VERSION = RELEASE_HEADING.group(1)
-CANONICAL_RELEASE_LINK = "https://github.com/tunabirgun/bulkseq-studio/releases/latest"
-RELEASE_TAG_LINK = "https://github.com/tunabirgun/bulkseq-studio/releases/tag/v"
-SITE_BASE = "https://tunabirgun.github.io/bulkseq-studio/"
-REPO_SLUG = "tunabirgun/bulkseq-studio"
+CANONICAL_RELEASE_LINK = "https://github.com/tunabirgun/BulkSeqStudio/releases/latest"
+RELEASE_TAG_LINK = "https://github.com/tunabirgun/BulkSeqStudio/releases/tag/v"
+SITE_BASE = "https://tunabirgun.github.io/BulkSeqStudio/"
+REPO_SLUG = "tunabirgun/BulkSeqStudio"
 
 
 def _read(path: Path) -> str:
@@ -411,7 +411,7 @@ def _replace_once(source: str, old: str, new: str) -> str:
         ("README.md", f"describes version {PUBLIC_VERSION}", f"version {PUBLIC_VERSION} is the current public release", "claims publication"),
         ("README.md", f"describes version {PUBLIC_VERSION}", "describes version 0.31.0", "release-status line does not name"),
         ("README.md", "Download from official releases", "Download from a mirror", "missing official-download route"),
-        ("README.md", CANONICAL_RELEASE_LINK, "https://github.com/tunabirgun/bulkseq-studio/releases", "canonical public-release link"),
+        ("README.md", CANONICAL_RELEASE_LINK, "https://github.com/tunabirgun/BulkSeqStudio/releases", "canonical public-release link"),
         ("README.md", "BulkSeq Studio is a desktop application for Windows and Linux ", "BulkSeq Studio is a desktop\napplication for Windows and Linux ", "one physical line"),
         ("README.md", f"({SITE_BASE}guide.html)", f"({SITE_BASE}guide-notes.html)", "link into the site does not resolve"),
         ("README.md", f"({SITE_BASE}faq.html#version-notices)", f"({SITE_BASE}faq.html#no-such-heading)", "link into the site does not resolve"),

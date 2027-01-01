@@ -8,8 +8,8 @@ authors:
     orcid: "https://orcid.org/0009-0009-1827-7933"
 version: "0.37.0"
 date-released: 2026-11-10
-url: "https://tunabirgun.github.io/bulkseq-studio/"
-repository-code: "https://github.com/tunabirgun/bulkseq-studio"
+url: "https://tunabirgun.github.io/BulkSeqStudio/"
+repository-code: "https://github.com/tunabirgun/BulkSeqStudio"
 license: MIT
 keywords:
   - bulk RNA-seq

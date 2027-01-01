@@ -224,4 +224,4 @@ foreach ($name in $assetNames) {
     }
 }
 Write-Host "Verified $($assetNames.Count) package assets on $tag."
-Write-Host "Done. Release: https://github.com/tunabirgun/bulkseq-studio/releases/tag/$tag"
+Write-Host "Done. Release: https://github.com/tunabirgun/BulkSeqStudio/releases/tag/$tag"

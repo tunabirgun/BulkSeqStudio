@@ -52,7 +52,7 @@ export function clusterPage({ step, grid, check, caution, note, warning, added, 
     note('Type the lines one at a time; text after <code>#</code> is a comment. The setup script is the general Linux installer despite <code>wsl</code> in its name, and it downloads several GB. Set <code>MAMBA_ROOT_PREFIX</code>, the folder that holds the analysis software, only if your home folder has less than about 15 GB free. Use this source installation on a cluster, not the AppImage, which needs FUSE and a newer system library.'))
   + `<pre><code>ssh USER@LOGIN_NODE
 tmux new -s bulkseq
-git clone --branch v0.37.0 https://github.com/tunabirgun/bulkseq-studio.git
+git clone --branch v0.37.0 https://github.com/tunabirgun/BulkSeqStudio.git
 cd bulkseq-studio
 export MAMBA_ROOT_PREFIX=/path/with/room/micromamba   # optional, see the note
 bash scripts/setup_wsl_bioenv.sh bulkseq full
